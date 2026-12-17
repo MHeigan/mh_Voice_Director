@@ -22,9 +22,10 @@ The first public release.
 - Clap trigger: "on clap start" or "on clap go to key two"; two quick claps
   fire it once. It runs out after five minutes.
 - Character mode: ask a question by name ("Rigby, are you ready?") and the
-  rig answers with a nod, a head shake or a shrug, then returns to where it
-  was. Nine names, smooth or exact style, three sizes, and YES / NO / SHRUG
-  buttons to try them.
+  rig answers with a nod, a head shake or an excited bounce, then returns to
+  where it was. Nine names, smooth or exact style, three sizes, and YES / NO /
+  EXCITED buttons to try them. On a linked rig each gesture practises once per
+  spot and then plays from poses stored on the head.
 - Spoken replies in Windows' own voice, and the VOICE page: a live waveform
   with every command lit up and captioned, what it heard, the move and the
   mode.
