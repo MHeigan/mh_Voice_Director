@@ -2,7 +2,7 @@
 
 Voice control for edelkrone HeadONE and SliderONE moves on Windows. Shape the
 move with spoken commands, pick timelapse, stop motion, real time or focus
-stack, then say "go" -- or clap twice. The rig answers in a spoken voice, the
+stack, then say "go" -- or clap twice. The rig answers with droid sounds, the
 screen shows a live waveform with every command captioned, and "stop" halts
 all motion at any time. Speech is recognised offline, on this computer: no audio is recorded, stored or sent anywhere.
 
@@ -33,12 +33,14 @@ Unzip anywhere and run the exe; no installer is needed.
 - **Clap trigger** -- "on clap start", then two quick claps start the run from
   across the room. It fires once, runs out after five minutes, and "stop"
   disarms it.
-- **It talks back** -- Windows' own voice reads every change and every move
-  back to you, so a misheard word gets noticed.
+- **It answers** -- every reply gets a droid sound (a trill when a move waits
+  for "go", a falling one when it can't), with the words on screen, so a
+  misheard word gets noticed. Windows' own voice can read them instead.
 - **A character** -- tick Character mode and ask by name: "Rigby, are you
   keen to shoot something cool?" gets a nod, "Rigby, are you tired?" a head
-  shake, "Rigby, what do you think?" a shrug. Small gestures, started without
-  "go", that always end where they began. Smooth or exact, in three sizes.
+  shake, "Rigby, what do you think?" gets excited. Quick gestures, started
+  without "go", that end where they began: on a linked rig each one practises
+  once per spot, then plays from poses stored on the head. Three sizes.
 - **See what it heard** -- a live waveform of the microphone, with each
   command lit up and captioned the way the tool understood it.
 - **Offline** -- speech is recognised on the computer by the Vosk recogniser,
@@ -113,7 +115,7 @@ logs.
 Free software, (C) 2026 Martin P. Heigan, licensed
 [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode). See [LICENSE.md](LICENSE.md).
 
-edelkrone, HeadONE and SliderONE are trademarks of their owner. digiCamControl, Canon, Nikon, Windows and other names are the property of their owners and are used only to describe compatibility. Speech recognition by Vosk (Alpha Cephei), used under the Apache 2.0 licence.
+edelkrone, HeadONE and SliderONE are trademarks of their owner. digiCamControl, Canon, Nikon, Windows and other names are the property of their owners and are used only to describe compatibility. Speech recognition by Vosk (Alpha Cephei), used under the Apache 2.0 licence. The droid reply sounds are licensed from AudioJungle (Envato) and are not covered by the program's CC BY-NC-ND licence.
 
 ## Security
 

@@ -26,7 +26,7 @@ The first public release.
   where it was. Nine names, smooth or exact style, three sizes, and YES / NO /
   EXCITED buttons to try them. On a linked rig each gesture practises once per
   spot and then plays from poses stored on the head.
-- Spoken replies in Windows' own voice, and the VOICE page: a live waveform
+- Replies as droid sounds (or Windows' own voice), and the VOICE page: a live waveform
   with every command lit up and captioned, what it heard, the move and the
   mode.
 - Speech is recognised offline by Vosk, limited to the command words.

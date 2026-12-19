@@ -45,7 +45,9 @@ listed in THIRD_PARTY_NOTICES.txt.
 Trademarks: edelkrone, HeadONE and SliderONE are trademarks of their owner.
 digiCamControl, Canon, Nikon, Windows and other names are the property of
 their owners and are used only to describe compatibility. Speech recognition
-by Vosk (Alpha Cephei), used under the Apache 2.0 licence.
+by Vosk (Alpha Cephei), used under the Apache 2.0 licence. The droid reply
+sounds are licensed from AudioJungle (Envato) and are not covered by the
+program's CC BY-NC-ND licence.
 
 Not affiliated: mh_Voice_Director is not made or endorsed by edelkrone, but is
 an example of what's possible with the edelkrone SDK.
