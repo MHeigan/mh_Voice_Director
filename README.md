@@ -39,8 +39,8 @@ Unzip anywhere and run the exe; no installer is needed.
 - **A character** -- tick Character mode and ask by name: "Rigby, are you
   keen to shoot something cool?" gets a nod, "Rigby, are you tired?" a head
   shake, "Rigby, what do you think?" gets excited. Quick gestures, started
-  without "go", that end where they began: on a linked rig each one practises
-  once per spot, then plays from poses stored on the head. Three sizes.
+  without "go", in any order, that land back where they began. Three
+  sizes.
 - **See what it heard** -- a live waveform of the microphone, with each
   command lit up and captioned the way the tool understood it.
 - **Offline** -- speech is recognised on the computer by the Vosk recogniser,

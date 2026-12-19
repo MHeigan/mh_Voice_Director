@@ -24,8 +24,8 @@ The first public release.
 - Character mode: ask a question by name ("Rigby, are you ready?") and the
   rig answers with a nod, a head shake or an excited bounce, then returns to
   where it was. Nine names, smooth or exact style, three sizes, and YES / NO /
-  EXCITED buttons to try them. On a linked rig each gesture practises once per
-  spot and then plays from poses stored on the head.
+  EXCITED buttons to try them. Each one plays at once and comes back to the
+  same frame.
 - Replies as droid sounds (or Windows' own voice), and the VOICE page: a live waveform
   with every command lit up and captioned, what it heard, the move and the
   mode.
