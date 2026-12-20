@@ -39,8 +39,8 @@ Unzip anywhere and run the exe; no installer is needed.
 - **A character** -- tick Character mode and ask by name: "Rigby, are you
   keen to shoot something cool?" gets a nod, "Rigby, are you tired?" a head
   shake, "Rigby, what do you think?" gets excited. Quick gestures, started
-  without "go", in any order, that land back where they began. Three
-  sizes.
+  without "go", in any order, that land back where they began, with a
+  droid chirp on each stroke. Three sizes.
 - **See what it heard** -- a live waveform of the microphone, with each
   command lit up and captioned the way the tool understood it.
 - **Offline** -- speech is recognised on the computer by the Vosk recogniser,
