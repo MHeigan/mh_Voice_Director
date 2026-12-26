@@ -2,7 +2,7 @@
 
 Voice control for edelkrone HeadONE and SliderONE moves on Windows. Shape the
 move with spoken commands, pick timelapse, stop motion, real time or focus
-stack, then say "go". The rig answers with droid sounds, the
+stack, then say "go" -- or clap. The rig answers with droid sounds, the
 screen shows a live waveform with every command captioned, and "stop" halts
 all motion at any time. Speech is recognised offline, on this computer: no audio is recorded, stored or sent anywhere.
 
@@ -30,6 +30,9 @@ Unzip anywhere and run the exe; no installer is needed.
 - **Run it** -- "preview", "start" (it says what it will do and asks if the
   path is clear), "continue" for the next stop-motion frame, "reshoot" to take
   the last photo again, "how many left", "say again".
+- **Clap trigger** -- "on clap start", then a clap starts the run from
+  across the room. It fires once, runs out after five minutes, and "stop"
+  disarms it.
 - **It answers** -- every reply gets a droid sound (a trill when a move waits
   for "go", a falling one when it can't), with the words on screen, so a
   misheard word gets noticed. Windows' own voice can read them instead.
