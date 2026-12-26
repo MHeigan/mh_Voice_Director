@@ -1,8 +1,8 @@
-# mh_Voice_Director v1.0.3
+# mh_Voice_Director v1.0.4
 
 Voice control for edelkrone HeadONE and SliderONE moves on Windows. Shape the
 move with spoken commands, pick timelapse, stop motion, real time or focus
-stack, then say "go" -- or clap twice. The rig answers with droid sounds, the
+stack, then say "go" -- or clap. The rig answers with droid sounds, the
 screen shows a live waveform with every command captioned, and "stop" halts
 all motion at any time. Speech is recognised offline, on this computer: no audio is recorded, stored or sent anywhere.
 
@@ -10,7 +10,7 @@ all motion at any time. Speech is recognised offline, on this computer: no audio
 
 ## Download
 
-**[Download the latest release](https://github.com/MHeigan/mh_Voice_Director/releases/latest)** -- `mh_Voice_Director_v1_0_3.zip`,
+**[Download the latest release](https://github.com/MHeigan/mh_Voice_Director/releases/latest)** -- `mh_Voice_Director_v1_0_4.zip`,
 with the User Manual and the Quick Start (every command on one page) inside.
 Unzip anywhere and run the exe; no installer is needed.
 
@@ -30,7 +30,7 @@ Unzip anywhere and run the exe; no installer is needed.
 - **Run it** -- "preview", "start" (it says what it will do and asks if the
   path is clear), "continue" for the next stop-motion frame, "reshoot" to take
   the last photo again, "how many left", "say again".
-- **Clap trigger** -- "on clap start", then two quick claps start the run from
+- **Clap trigger** -- "on clap start", then a clap starts the run from
   across the room. It fires once, runs out after five minutes, and "stop"
   disarms it.
 - **It answers** -- every reply gets a droid sound (a trill when a move waits
@@ -67,9 +67,9 @@ The release zip holds:
 
 | File | |
 |---|---|
-| `mh_Voice_Director_Win_x64_v1_0_3.exe` | the program -- unzip and double-click |
-| `mh_Voice_Director_v1_0_3_User_Manual.pdf` | user manual |
-| `mh_Voice_Director_v1_0_3_Quick_Start.pdf` | quick start, with every command |
+| `mh_Voice_Director_Win_x64_v1_0_4.exe` | the program -- unzip and double-click |
+| `mh_Voice_Director_v1_0_4_User_Manual.pdf` | user manual |
+| `mh_Voice_Director_v1_0_4_Quick_Start.pdf` | quick start, with every command |
 | `License_Agreement.pdf`, `License.txt` | licence terms |
 | `README.txt` | quick start |
 | `THIRD_PARTY_NOTICES.txt` | open-source notices |
